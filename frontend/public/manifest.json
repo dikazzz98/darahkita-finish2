@@ -1,0 +1,45 @@
+{
+  "short_name": "DarahKita",
+  "name": "DarahKita - Platform Donor Darah PMI",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#c62828",
+  "background_color": "#ffffff",
+  "orientation": "portrait",
+  "scope": "/",
+  "description": "Platform donor darah terintegrasi dari Palang Merah Indonesia",
+  "categories": ["health", "medical", "social"],
+  "lang": "id",
+  "dir": "ltr",
+  "prefer_related_applications": false,
+  "related_applications": [
+    {
+      "platform": "play",
+      "url": "https://play.google.com/store/apps/details?id=id.darahkita.app",
+      "id": "id.darahkita.app"
+    },
+    {
+      "platform": "itunes",
+      "url": "https://apps.apple.com/id/app/darahkita/id123456789"
+    }
+  ]
+}
